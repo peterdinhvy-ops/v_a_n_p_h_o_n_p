@@ -1,2 +1,10 @@
-streamlit
-google-genai
+{
+  "trang_thai": {
+    "Quan ly tai khoan": {"tinh_trang": "nghi", "viec_gan_nhat": "chua co"},
+    "Tim xu huong": {"tinh_trang": "nghi", "viec_gan_nhat": "chua co"},
+    "Tao video": {"tinh_trang": "nghi", "viec_gan_nhat": "chua co"},
+    "Kiem tien": {"tinh_trang": "nghi", "viec_gan_nhat": "chua co"}
+  },
+  "bao_cao": [],
+  "xu_huong": []
+}
